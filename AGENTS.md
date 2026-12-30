@@ -10,9 +10,9 @@ Not in production: Incutec does not make or sell this version.
 
 The ESP32-C3 (U1) runs ExpressLRS, communicates with the flight controller over
 UART0/CRSF, and drives the WS2812B status LED (D1). The SX1281 (U3) uses SPI and
-a 52 MHz TCXO. Its 2.4 GHz RFIO passes through the 2450FM07D0034T filter (FL1)
+a 52 MHz TCXO. Its 2.4 GHz RFIO passes through the 2450FM07D0034001T filter (FL1)
 to the 47948-0001 ceramic link antenna (AE2); there is no PA, LNA or RF switch.
-The 2450AT18A100E antenna (AE1, net `WIFI`) belongs only to the ESP32-C3 Wi-Fi
+The 2450AT18A0100001E antenna (AE1, net `WIFI`) belongs only to the ESP32-C3 Wi-Fi
 interface used for flashing and configuration.
 
 ## Power
@@ -31,9 +31,9 @@ interface used for flashing and configuration.
 | MCU | U1 | ESP32-C3 | | QFN-32 |
 | 3.3 V LDO | U2 | TLV75533PDQNR | C2861882 | 500 mA |
 | 2.4 GHz radio | U3 | SX1281IMLTRT | C2151551 | |
-| 2.4 GHz filter | FL1 | 2450FM07D0034T | C2651081 | |
+| 2.4 GHz filter | FL1 | 2450FM07D0034001T | C6054595 | SX1281-matched; legacy PN 2450FM07D0034T (C2651081) |
 | ELRS antenna | AE2 | 47948-0001 | C152351 | On-board ceramic |
-| Wi-Fi antenna | AE1 | 2450AT18A100E | C89334 | ESP32-C3 only |
+| Wi-Fi antenna | AE1 | 2450AT18A0100001E | C17430588 | ESP32-C3 only; legacy PN 2450AT18A100E |
 | Radio TCXO | OSC1 | OW7EL89CENUNFAYLC-52M | C22434896 | 52 MHz |
 | MCU crystal | X1 | CJ17-400001010B20 | C2875272 | 40 MHz |
 | Status LED | D1 | XL-1010RGBC-WS2812B | C5349953 | |
@@ -93,6 +93,7 @@ The [OpenDrone board rules](https://github.com/OpenDrone-hw/.github/blob/main/CO
 
 | Rev | Date | Change |
 |---|---|---|
+| rev2.3 (fork) | 2026-12-30 | Back silkscreen wordmark replaced by droneAid icon; front pad labels in KiCad default font. Parts swapped for stock: AE1 and FL1 to Johanson's new part numbers (same parts), L2 to LQP03HQ2N5B02D, C24/C26/C27 to GRM033R71A103KA01D. |
 | rev2.3 | 2026-11-12 | Removed ground connections on U1 GPIO10 and OSC1 DNC. PCB title block and archive name `rev2.3`. |
 | rev2.2 | 2026-09-09 | Added LCSC fields for placed parts. Removed three orphan test pads. The PCB title block reads `rev2`. |
 | rev2 | 2026-08-14 | Fab set re-exported. |
