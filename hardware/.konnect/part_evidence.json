@@ -403,6 +403,185 @@
           }
         }
       }
+    },
+    {
+      "id": "pe_8761f864fd91074b",
+      "supersedes": null,
+      "decision": {
+        "symbol_uuid": "ca7b1f9b-58b8-4871-9709-418cd127e3a8",
+        "reference": "FL1",
+        "identity": {
+          "manufacturer": "Murata Electronics",
+          "mpn": "LFB152G45CB2D320",
+          "package": "SMD-4P,1x0.5mm",
+          "lcsc": "C2650940"
+        },
+        "supply_route": {
+          "route": "jlcpcb_assembly"
+        },
+        "build_context": {
+          "quantity": 5
+        },
+        "catalog": {
+          "observed": {
+            "applicable_break": {
+              "max_quantity": 49,
+              "min_quantity": 1,
+              "unit_price": 0.114
+            },
+            "currency": "USD",
+            "downloaded_at": "2026-12-30T11:40:19Z",
+            "observed_at": "2026-12-21T15:31:06Z",
+            "observed_at_basis": "feed_last_modified",
+            "price_breaks": [
+              {
+                "max_quantity": 49,
+                "min_quantity": 1,
+                "unit_price": 0.114
+              },
+              {
+                "max_quantity": 149,
+                "min_quantity": 50,
+                "unit_price": 0.096
+              },
+              {
+                "max_quantity": 499,
+                "min_quantity": 150,
+                "unit_price": 0.088
+              },
+              {
+                "max_quantity": 2499,
+                "min_quantity": 500,
+                "unit_price": 0.081
+              },
+              {
+                "max_quantity": 4999,
+                "min_quantity": 2500,
+                "unit_price": 0.076
+              },
+              {
+                "max_quantity": null,
+                "min_quantity": 5000,
+                "unit_price": 0.073
+              }
+            ],
+            "quantity": 5,
+            "source": "https://bouni.github.io/kicad-jlcpcb-tools",
+            "stock": 39995
+          }
+        },
+        "other_observations": [
+          {
+            "kind": "stock",
+            "value": 172450,
+            "source": "JLCPCB live stock checked by coordinator",
+            "observed_at": "2026-12-30"
+          }
+        ],
+        "qualification_reasons": [
+          "2.45 GHz LTCC BPF, 50 ohm, 1.0x0.5 mm; land pattern checked against Murata CD320-01 datasheet",
+          "Live JLC stock 172,450 (coordinator check 2026-12-30)"
+        ],
+        "record": {
+          "source": {
+            "kind": "catalog",
+            "ref": "LCSC C2650940"
+          },
+          "observed_at": "2026-12-21T15:31:06Z",
+          "content_sha256": null,
+          "subject": {
+            "id": "FL1",
+            "sha256": "aaa7badd2a7fc1d0e592f9035aee11cedf9b8ffc1aab37465c37ec60f9ee9f82"
+          },
+          "tools": {
+            "konnect": "0.25.0",
+            "kicad": null
+          },
+          "reviewed_revision": {
+            "sha256": "5e13cb8620e65021546326a0436e4d589b2dab01144ec8c31d439c387a029b81",
+            "files": {
+              "esp32c3_sx1281_lite.kicad_sch": "e204865b1028bfd97985dc5e698c1b8c857ca63447fca1a4847ecafff28053cf"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "pe_ecc30b29b67238b1",
+      "supersedes": null,
+      "decision": {
+        "symbol_uuid": "bc13414e-7df4-49b8-9d80-597a253f66f2",
+        "reference": "C2",
+        "identity": {
+          "manufacturer": "Murata Electronics",
+          "mpn": "GRM0335C1H330JA01D",
+          "package": "0201",
+          "lcsc": "C76925"
+        },
+        "supply_route": {
+          "route": "jlcpcb_assembly"
+        },
+        "build_context": {
+          "quantity": 5
+        },
+        "catalog": {
+          "observed": {
+            "applicable_break": {
+              "max_quantity": null,
+              "min_quantity": 1,
+              "unit_price": 0.003
+            },
+            "currency": "USD",
+            "downloaded_at": "2026-12-30T11:40:19Z",
+            "observed_at": "2026-12-21T15:31:06Z",
+            "observed_at_basis": "feed_last_modified",
+            "price_breaks": [
+              {
+                "max_quantity": null,
+                "min_quantity": 1,
+                "unit_price": 0.003
+              }
+            ],
+            "quantity": 5,
+            "source": "https://bouni.github.io/kicad-jlcpcb-tools",
+            "stock": 237317
+          }
+        },
+        "other_observations": [
+          {
+            "kind": "stock",
+            "value": 181279,
+            "source": "JLCPCB live stock checked by coordinator",
+            "observed_at": "2026-12-30"
+          }
+        ],
+        "qualification_reasons": [
+          "33pF C0G 50V 0201 series DC block at 2.4 GHz (|Z| ~2 ohm)",
+          "Live JLC stock 181,279 (coordinator check 2026-12-30)"
+        ],
+        "record": {
+          "source": {
+            "kind": "catalog",
+            "ref": "LCSC C76925"
+          },
+          "observed_at": "2026-12-21T15:31:06Z",
+          "content_sha256": null,
+          "subject": {
+            "id": "C2",
+            "sha256": "06d6e7d2cf17b098a65cac681f44ba0c4f23d00498a4c6d77ef947336df3b2fd"
+          },
+          "tools": {
+            "konnect": "0.25.0",
+            "kicad": null
+          },
+          "reviewed_revision": {
+            "sha256": "5e13cb8620e65021546326a0436e4d589b2dab01144ec8c31d439c387a029b81",
+            "files": {
+              "esp32c3_sx1281_lite.kicad_sch": "e204865b1028bfd97985dc5e698c1b8c857ca63447fca1a4847ecafff28053cf"
+            }
+          }
+        }
+      }
     }
   ]
 }
