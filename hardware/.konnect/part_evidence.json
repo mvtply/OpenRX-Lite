@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "pe_3f628712d31b4f3b",
+      "supersedes": null,
+      "decision": {
+        "symbol_uuid": "96ef32de-64ac-46bb-bff4-e7a64bda7d68",
+        "reference": "AE1",
+        "identity": {
+          "manufacturer": "Johanson Dielectrics",
+          "mpn": "2450AT18A0100001E",
+          "package": "1206",
+          "lcsc": "C17430588"
+        },
+        "supply_route": {
+          "route": "jlcpcb_assembly"
+        },
+        "build_context": {
+          "quantity": 105,
+          "variant": "100x batch (5x pilot first)"
+        },
+        "catalog": {
+          "observed": {
+            "applicable_break": {
+              "max_quantity": null,
+              "min_quantity": 100,
+              "unit_price": 0.759
+            },
+            "currency": "USD",
+            "downloaded_at": "2026-12-30T11:40:19Z",
+            "observed_at": "2026-12-21T15:31:06Z",
+            "observed_at_basis": "feed_last_modified",
+            "price_breaks": [
+              {
+                "max_quantity": 9,
+                "min_quantity": 1,
+                "unit_price": 0.8
+              },
+              {
+                "max_quantity": 29,
+                "min_quantity": 10,
+                "unit_price": 0.783
+              },
+              {
+                "max_quantity": 99,
+                "min_quantity": 30,
+                "unit_price": 0.772
+              },
+              {
+                "max_quantity": null,
+                "min_quantity": 100,
+                "unit_price": 0.759
+              }
+            ],
+            "quantity": 105,
+            "source": "https://bouni.github.io/kicad-jlcpcb-tools",
+            "stock": 2389
+          }
+        },
+        "other_observations": [
+          {
+            "kind": "lifecycle",
+            "value": "legacy C89334 discontinued at JLCPCB (stock 0, 'no longer manufactured')",
+            "source": "jlcpcb.com live API",
+            "observed_at": "2026-12-30"
+          }
+        ],
+        "qualification_reasons": [
+          "Johanson global part number for legacy 2450AT18A100E; PCN states no physical change",
+          "Same 3.2x1.6 mm 1206 land pattern as ANT-SMD_L3.2-W1.6",
+          "Live JLCPCB stock 2,036 on 2026-12-30 covers 5x and 100x"
+        ],
+        "record": {
+          "source": {
+            "kind": "catalog",
+            "ref": "LCSC C17430588"
+          },
+          "observed_at": "2026-12-21T15:31:06Z",
+          "content_sha256": null,
+          "subject": {
+            "id": "AE1",
+            "sha256": "e530fd17bf579ed978628aac8c769100cc5137fa13b22c97693663a8d23b9549"
+          },
+          "tools": {
+            "konnect": "0.25.0",
+            "kicad": null
+          },
+          "reviewed_revision": {
+            "sha256": "f79ba2935363ee2a4e40cf70a70980e9cf720e97e3cd384ee4d34d2c5a9b34f0",
+            "files": {
+              "esp32c3_sx1281_lite.kicad_sch": "5dc851b43dcf850172cfc3e019d00518e8d0937ca02daa336e3bc97a19a786cb"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "pe_a7cadd91bd315eac",
+      "supersedes": null,
+      "decision": {
+        "symbol_uuid": "db50c759-9503-4776-92be-bd88ea0cd35b",
+        "reference": "L2",
+        "identity": {
+          "manufacturer": "Murata Electronics",
+          "mpn": "LQP03HQ2N5B02D",
+          "package": "0201",
+          "lcsc": "C237441"
+        },
+        "supply_route": {
+          "route": "jlcpcb_assembly"
+        },
+        "build_context": {
+          "quantity": 105,
+          "variant": "100x batch (5x pilot first)"
+        },
+        "catalog": {
+          "observed": {
+            "applicable_break": {
+              "max_quantity": 199,
+              "min_quantity": 1,
+              "unit_price": 0.036
+            },
+            "currency": "USD",
+            "downloaded_at": "2026-12-30T11:40:19Z",
+            "observed_at": "2026-12-21T15:31:06Z",
+            "observed_at_basis": "feed_last_modified",
+            "price_breaks": [
+              {
+                "max_quantity": 199,
+                "min_quantity": 1,
+                "unit_price": 0.036
+              },
+              {
+                "max_quantity": 599,
+                "min_quantity": 200,
+                "unit_price": 0.029
+              },
+              {
+                "max_quantity": 1999,
+                "min_quantity": 600,
+                "unit_price": 0.025
+              },
+              {
+                "max_quantity": 14999,
+                "min_quantity": 2000,
+                "unit_price": 0.023
+              },
+              {
+                "max_quantity": 29999,
+                "min_quantity": 15000,
+                "unit_price": 0.018
+              },
+              {
+                "max_quantity": null,
+                "min_quantity": 30000,
+                "unit_price": 0.017
+              }
+            ],
+            "quantity": 105,
+            "source": "https://bouni.github.io/kicad-jlcpcb-tools",
+            "stock": 18230
+          }
+        },
+        "qualification_reasons": [
+          "Same Murata LQP03 0201 thin-film family as LQP03TN2N5C02D, 2.5 nH, tighter +/-0.1 nH, higher Q (20 vs 14 @500 MHz), 600 mA",
+          "Old C206435 has 13 pcs at JLCPCB, short even for 5x after 10-pc attrition",
+          "Live JLCPCB stock 16,521 on 2026-12-30"
+        ],
+        "record": {
+          "source": {
+            "kind": "catalog",
+            "ref": "LCSC C237441"
+          },
+          "observed_at": "2026-12-21T15:31:06Z",
+          "content_sha256": null,
+          "subject": {
+            "id": "L2",
+            "sha256": "ccb56b7bef07b5c4119c3126c5b7ebaef6d59af9c24cf852c2e789577fb86ae7"
+          },
+          "tools": {
+            "konnect": "0.25.0",
+            "kicad": null
+          },
+          "reviewed_revision": {
+            "sha256": "cb512bae0321aa9289f395cf9ae3d85fbf6219c38aea8dd428d7ae0e9d1d1b90",
+            "files": {
+              "esp32c3_sx1281_lite.kicad_sch": "baac95f3164316ce7bf1d0b15207ce7fdf96447bb379e574719c06ad5b1e2008"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "pe_0e2c5b0a148d809e",
+      "supersedes": null,
+      "decision": {
+        "symbol_uuid": "68076e7c-5410-4a4a-92aa-47604ccd7a84",
+        "reference": "C24",
+        "identity": {
+          "manufacturer": "Murata Electronics",
+          "mpn": "GRM033R71A103KA01D",
+          "package": "0201",
+          "lcsc": "C76941"
+        },
+        "supply_route": {
+          "route": "jlcpcb_assembly"
+        },
+        "build_context": {
+          "quantity": 315,
+          "variant": "100x batch (5x pilot first), C24/C26/C27 share this part"
+        },
+        "catalog": {
+          "observed": {
+            "applicable_break": {
+              "max_quantity": null,
+              "min_quantity": 1,
+              "unit_price": 0.005
+            },
+            "currency": "USD",
+            "downloaded_at": "2026-12-30T11:40:19Z",
+            "observed_at": "2026-12-21T15:31:06Z",
+            "observed_at_basis": "feed_last_modified",
+            "price_breaks": [
+              {
+                "max_quantity": null,
+                "min_quantity": 1,
+                "unit_price": 0.005
+              }
+            ],
+            "quantity": 315,
+            "source": "https://bouni.github.io/kicad-jlcpcb-tools",
+            "stock": 520730
+          }
+        },
+        "qualification_reasons": [
+          "Same Murata GRM033 0201 10 nF 10 V +/-10% as GRM033R61A103KA01J, X7R instead of X5R (better)",
+          "Old C2168164 has 37 pcs, short for 100x (300 + attrition)",
+          "Live JLCPCB stock 478,941 on 2026-12-30"
+        ],
+        "record": {
+          "source": {
+            "kind": "catalog",
+            "ref": "LCSC C76941"
+          },
+          "observed_at": "2026-12-21T15:31:06Z",
+          "content_sha256": null,
+          "subject": {
+            "id": "C24",
+            "sha256": "5d51aba7753404490d526113f498e329f39a5a9aa427e3c50891afc5a50fb679"
+          },
+          "tools": {
+            "konnect": "0.25.0",
+            "kicad": null
+          },
+          "reviewed_revision": {
+            "sha256": "8c03bbd212b4ceb03af6dc307cebc0d4b4b4748562c46faa90addc3e79c2e682",
+            "files": {
+              "esp32c3_sx1281_lite.kicad_sch": "a29d5646bca290d31701261db94edfaf39883fb135911cd500ba4367b3a5394b"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "pe_24dd46f10339728a",
+      "supersedes": null,
+      "decision": {
+        "symbol_uuid": "5c82c2d3-aeb1-4fc6-8e9e-c6f97818da3c",
+        "reference": "C26",
+        "identity": {
+          "manufacturer": "Murata Electronics",
+          "mpn": "GRM033R71A103KA01D",
+          "package": "0201",
+          "lcsc": "C76941"
+        },
+        "supply_route": {
+          "route": "jlcpcb_assembly"
+        },
+        "build_context": {
+          "quantity": 315,
+          "variant": "100x batch (5x pilot first), C24/C26/C27 share this part"
+        },
+        "catalog": {
+          "observed": {
+            "applicable_break": {
+              "max_quantity": null,
+              "min_quantity": 1,
+              "unit_price": 0.005
+            },
+            "currency": "USD",
+            "downloaded_at": "2026-12-30T11:40:19Z",
+            "observed_at": "2026-12-21T15:31:06Z",
+            "observed_at_basis": "feed_last_modified",
+            "price_breaks": [
+              {
+                "max_quantity": null,
+                "min_quantity": 1,
+                "unit_price": 0.005
+              }
+            ],
+            "quantity": 315,
+            "source": "https://bouni.github.io/kicad-jlcpcb-tools",
+            "stock": 520730
+          }
+        },
+        "qualification_reasons": [
+          "Same Murata GRM033 0201 10 nF 10 V +/-10% as GRM033R61A103KA01J, X7R instead of X5R (better)",
+          "Old C2168164 has 37 pcs, short for 100x (300 + attrition)",
+          "Live JLCPCB stock 478,941 on 2026-12-30"
+        ],
+        "record": {
+          "source": {
+            "kind": "catalog",
+            "ref": "LCSC C76941"
+          },
+          "observed_at": "2026-12-21T15:31:06Z",
+          "content_sha256": null,
+          "subject": {
+            "id": "C26",
+            "sha256": "0f4c6cbf10e2961bf3bce325e478ec7f6da99a3f3adf6638c816e49afb514f78"
+          },
+          "tools": {
+            "konnect": "0.25.0",
+            "kicad": null
+          },
+          "reviewed_revision": {
+            "sha256": "e5db6ffcd206e96430603737328ec0d48e86be6305423854b7b04b4918463431",
+            "files": {
+              "esp32c3_sx1281_lite.kicad_sch": "8bcec457a092c3d8b72d1f5e4c903a7ffdc491229ffffb9e5fe9206bbdd15fd2"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "pe_b5c6bdacf4c25fae",
+      "supersedes": null,
+      "decision": {
+        "symbol_uuid": "1bd6f498-ed0c-4eac-852b-66666736060e",
+        "reference": "C27",
+        "identity": {
+          "manufacturer": "Murata Electronics",
+          "mpn": "GRM033R71A103KA01D",
+          "package": "0201",
+          "lcsc": "C76941"
+        },
+        "supply_route": {
+          "route": "jlcpcb_assembly"
+        },
+        "build_context": {
+          "quantity": 315,
+          "variant": "100x batch (5x pilot first), C24/C26/C27 share this part"
+        },
+        "catalog": {
+          "observed": {
+            "applicable_break": {
+              "max_quantity": null,
+              "min_quantity": 1,
+              "unit_price": 0.005
+            },
+            "currency": "USD",
+            "downloaded_at": "2026-12-30T11:40:19Z",
+            "observed_at": "2026-12-21T15:31:06Z",
+            "observed_at_basis": "feed_last_modified",
+            "price_breaks": [
+              {
+                "max_quantity": null,
+                "min_quantity": 1,
+                "unit_price": 0.005
+              }
+            ],
+            "quantity": 315,
+            "source": "https://bouni.github.io/kicad-jlcpcb-tools",
+            "stock": 520730
+          }
+        },
+        "qualification_reasons": [
+          "Same Murata GRM033 0201 10 nF 10 V +/-10% as GRM033R61A103KA01J, X7R instead of X5R (better)",
+          "Old C2168164 has 37 pcs, short for 100x (300 + attrition)",
+          "Live JLCPCB stock 478,941 on 2026-12-30"
+        ],
+        "record": {
+          "source": {
+            "kind": "catalog",
+            "ref": "LCSC C76941"
+          },
+          "observed_at": "2026-12-21T15:31:06Z",
+          "content_sha256": null,
+          "subject": {
+            "id": "C27",
+            "sha256": "a32793eb935d4db5ca32d811d725f8f5f04783d995d3641a58e832fabf6c9769"
+          },
+          "tools": {
+            "konnect": "0.25.0",
+            "kicad": null
+          },
+          "reviewed_revision": {
+            "sha256": "808a06185e7ccbde640b122d85c9574042bcd5c6453707b267f8034d5463f463",
+            "files": {
+              "esp32c3_sx1281_lite.kicad_sch": "a7d675c938c8b2d40463d3eb6906f26eb3de9661d00542158ef2afe379400d0b"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

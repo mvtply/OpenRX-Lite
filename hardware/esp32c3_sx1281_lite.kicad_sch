@@ -6898,7 +6898,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2168164"
+		(property "LCSC" "C76941"
 			(at 73.66 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6909,7 +6909,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2168164"
+		(property "LCSC Part" "C76941"
 			(at 73.66 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6920,7 +6920,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Murata Electronics"
 			(at 153.67 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -6931,7 +6931,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM033R61A103KA01J"
+		(property "MPN" "GRM033R71A103KA01D"
 			(at 153.67 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -8672,7 +8672,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2168164"
+		(property "LCSC" "C76941"
 			(at 53.34 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -8683,7 +8683,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2168164"
+		(property "LCSC Part" "C76941"
 			(at 53.34 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -8694,7 +8694,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Murata Electronics"
 			(at 83.82 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8705,7 +8705,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM033R61A103KA01J"
+		(property "MPN" "GRM033R71A103KA01D"
 			(at 83.82 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9163,7 +9163,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2168164"
+		(property "LCSC" "C76941"
 			(at 330.2 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -9174,7 +9174,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2168164"
+		(property "LCSC Part" "C76941"
 			(at 330.2 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -9185,7 +9185,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Murata Electronics"
 			(at 250.19 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -9196,7 +9196,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM033R61A103KA01J"
+		(property "MPN" "GRM033R71A103KA01D"
 			(at 250.19 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -10595,7 +10595,7 @@
 				)
 			)
 		)
-		(property "Value" "2450AT18A100E"
+		(property "Value" "2450AT18A0100001E"
 			(at 335.28 205.994 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10616,7 +10616,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/RF-Antenna_JOHANSON_2450AT18A100E_2450AT18A100E_C89334.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17430588.html"
 			(at 320.04 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10638,7 +10638,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C89334"
+		(property "LCSC Part" "C17430588"
 			(at 317.5 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10649,7 +10649,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C89334"
+		(property "LCSC" "C17430588"
 			(at 412.75 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -10671,7 +10671,7 @@
 				)
 			)
 		)
-		(property "MPN" "2450AT18A100E"
+		(property "MPN" "2450AT18A0100001E"
 			(at 320.04 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -12445,7 +12445,7 @@
 				)
 			)
 		)
-		(property "Value" "2450FM07D0034T"
+		(property "Value" "2450FM07D0034001T"
 			(at 175.26 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12466,7 +12466,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2651081.pdf"
+		(property "Datasheet" "https://www.johansontechnology.com/docs/4909/IPD-2450FM07D0034001T.pdf"
 			(at 158.75 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12488,7 +12488,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JOHANSON(约翰逊)"
+		(property "Manufacturer" "Johanson Technology"
 			(at 158.75 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -12499,7 +12499,7 @@
 				)
 			)
 		)
-		(property "MPN" "2450FM07D0034T"
+		(property "MPN" "2450FM07D0034001T"
 			(at 158.75 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -12510,7 +12510,7 @@
 				)
 			)
 		)
-		(property "LCSC Part_1" "C2651081"
+		(property "LCSC Part_1" "C6054595"
 			(at 158.75 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12521,7 +12521,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2651081"
+		(property "LCSC" "C6054595"
 			(at 158.75 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -12552,7 +12552,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC Part" "C6054595"
+			(at 158.75 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing" "JLCPCB stock 0 on 2026-12-30: pre-order C6054595 or consign from Digi-Key 712-2450FM07D0034001TCT-ND"
+			(at 158.75 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 167.64 237.49 0)
@@ -13100,7 +13118,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C206435"
+		(property "LCSC" "C237441"
 			(at 309.88 200.66 90)
 			(hide yes)
 			(show_name no)
@@ -13111,7 +13129,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Murata Electronics"
 			(at 309.88 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -13122,7 +13140,7 @@
 				)
 			)
 		)
-		(property "MPN" "LQP03TN2N5C02D"
+		(property "MPN" "LQP03HQ2N5B02D"
 			(at 309.88 200.66 0)
 			(hide yes)
 			(show_name no)
